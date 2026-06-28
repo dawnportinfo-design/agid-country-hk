@@ -1,0 +1,22 @@
+{
+  "version": "agid-sources-v1",
+  "countryCode": "HK",
+  "policy": "Source metadata only. Raw government, OSM, Overture, postal, and building extracts must be external packs unless reviewed and non-personal.",
+  "sources": [
+    {
+      "id": "official-open-data",
+      "status": "candidate",
+      "storesRawPersonalAddress": false
+    },
+    {
+      "id": "openstreetmap-derived-metadata",
+      "status": "candidate",
+      "storesRawPersonalAddress": false
+    },
+    {
+      "id": "overture-derived-metadata",
+      "status": "candidate",
+      "storesRawPersonalAddress": false
+    }
+  ]
+}

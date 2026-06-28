@@ -1,0 +1,21 @@
+{
+  "version": "agid-tests-v1",
+  "fixturesUseSyntheticDataOnly": true,
+  "countryCode": "HK",
+  "cases": [
+    {
+      "id": "hk-breadcrumb-reconstruction",
+      "input": {
+        "agid": "AGID-HK-SYNTHETIC-001"
+      },
+      "expected": {
+        "status": "pass",
+        "personalAddressReturned": false
+      }
+    },
+    {
+      "id": "hk-postal-status",
+      "expected": "no-postal-code-strong-geo-oss"
+    }
+  ]
+}
